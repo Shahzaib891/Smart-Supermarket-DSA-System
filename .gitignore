@@ -1,0 +1,17 @@
+# Compiled files
+*.exe
+*.o
+*.obj
+*.out
+
+# Runtime/generated data
+data/customers/
+data/orders/
+data/sales.txt
+logs/
+
+# Editor/system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

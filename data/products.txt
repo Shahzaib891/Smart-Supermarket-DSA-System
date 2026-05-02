@@ -1,0 +1,7 @@
+101|Milk Pack|250.00|5.00|40|Dairy
+103|Rice 5KG|1450.00|10.00|0|Grocery
+104|Cooking Oil|650.00|7.50|14|Grocery
+105|Shampoo|420.00|12.00|8|Personal Care
+106|Flour 10KG|950.00|50.00|67|Food
+107|Bread|100.00|8.00|45|Bakery
+108|Mineral Water|20.00|5.00|90|Drinks
